@@ -1,0 +1,195 @@
+{
+  "digitalProductPassportId": "urn:uuid:7d3f9a2e-4c1b-4e8a-9f60-2b5c8d1e0a47",
+  "uniqueProductIdentifier": "https://aleskacovsky.github.io/dpp.github.io/dpp/batteries/SN-2027-000123.json",
+  "granularity": "https://repository.product-passport.ec.europa.eu/core/vocabs/granularity-level#item",
+  "dppStatus": "https://repository.product-passport.ec.europa.eu/core/vocabs/instance-status#validStatus",
+  "lastUpdate": "2027-03-15T09:30:00Z",
+  "contentSpecificationIds": [
+    "https://repository.product-passport.ec.europa.eu/core/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/1.0.0",
+    "https://repository.product-passport.ec.europa.eu/product/batteries/subgroup/evb/1.0.0"
+  ],
+  "registrantIdentity": "Vzorová Baterie s.r.o.",
+  "manufacturerIdentification": {
+    "manufacturerName": "Vzorová Baterie s.r.o.",
+    "manufacturerTradeName": "VzorCell",
+    "manufacturerTrademark": "VzorCell®"
+  },
+  "manufacturerPostalAddress": "Průmyslová 1, 530 02 Pardubice, Česká republika",
+  "manufacturerContactDetails": {
+    "manufacturerWebsite": "https://www.example.com",
+    "manufacturerEmail": "mailto:pas@example.com"
+  },
+  "batteryCategory": "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-category#electricVehicleBattery",
+  "batteryIdentification": {
+    "modelIdentifier": "VB-60-LFP",
+    "batchNumber": "B-2027-02",
+    "serialNumber": "SN-2027-000123"
+  },
+  "manufacturingPlace": {
+    "manufacturingCity": "Pardubice",
+    "manufacturingRegion": "Pardubický kraj",
+    "manufacturingCountry": "CZE"
+  },
+  "manufacturingDate": "2027-02",
+  "batteryWeight": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#kilogram",
+    "value": 412.5
+  },
+  "batteryCapacity": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ampereHour",
+    "value": 180
+  },
+  "batteryChemistry": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemistry#lithiumIonLFP"
+  ],
+  "hazardousSubstances": [
+    "Hexafluorofosforečnan lithný (LiPF6)",
+    "Ethylenkarbonát"
+  ],
+  "extinguishingAgent": {
+    "cs-CZ": "Velké množství vody pro chlazení; malé požáry hasicí prášek třídy D.",
+    "en-GB": "Large quantities of water for cooling; class D dry powder for small fires."
+  },
+  "criticalRawMaterials": [
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#lithium",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#graphite",
+    "https://repository.product-passport.ec.europa.eu/core/vocabs/critical-raw-material#phosphorus"
+  ],
+  "renewableContentShare": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 4.5
+  },
+  "minimalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 280,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "nominalVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 332.8,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "maximumVoltage": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#volt",
+    "value": 379.6,
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 55,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "originalPowerCapability": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+    "value": 150000
+  },
+  "powerLimit": [
+    {
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#watt",
+      "value": 180000,
+      "valueRange": {
+        "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+        "lowerBound": 10,
+        "upperBound": 45,
+        "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+      }
+    }
+  ],
+  "notInUseTemperatureRange": {
+    "notInUseTemperatureRangeTest": {
+      "cs-CZ": "Skladování mimo provoz dle IEC 62660-1, -20 °C až 45 °C."
+    },
+    "valueRange": {
+      "observedCharacteristic": "https://repository.product-passport.ec.europa.eu/core/vocabs/observed-characteristic#temperature",
+      "lowerBound": -20,
+      "upperBound": 45,
+      "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#degreeCelsius"
+    }
+  },
+  "commercialWarrantyPeriod": 96,
+  "internalCellResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.00025
+  },
+  "internalPackResistance": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#ohm",
+    "value": 0.075
+  },
+  "cycleLifeDischargeCRate": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#reciprocalHour",
+    "value": 1
+  },
+  "separateCollectionSymbol": true,
+  "chemicalSymbol": [
+    "https://repository.product-passport.ec.europa.eu/product/batteries/vocabs/battery-chemical-symbol#noneSymbol"
+  ],
+  "euDeclarationOfConformity": {
+    "resourceTitle": "EU prohlášení o shodě VB-60-LFP",
+    "contentType": "application/pdf",
+    "url": "https://pas.example.com/docs/vb-60-lfp/eu-doc.pdf",
+    "language": "cs-CZ"
+  },
+  "wasteBatteryPreventionManagementInfo": {
+    "endUserRoleInWastePrevention": {
+      "cs-CZ": "Používejte baterii dle návodu a chraňte ji před mechanickým poškozením."
+    },
+    "endUserRoleInSeparateCollection": {
+      "cs-CZ": "Baterii neodkládejte do směsného komunálního odpadu."
+    },
+    "separateCollectionPoints": {
+      "cs-CZ": "Seznam sběrných míst: https://www.example.com/sber"
+    },
+    "takeBackCollectionPoints": {
+      "cs-CZ": "Baterii bezplatně odevzdejte autorizovanému servisu výrobce vozidla."
+    },
+    "preparationForReuseFacilities": {
+      "cs-CZ": "Autorizované zařízení pro opětovné použití: Vzorová Baterie s.r.o., Pardubice."
+    },
+    "preparationForRepurposingFacilities": {
+      "cs-CZ": "Autorizované zařízení pro změnu účelu: Vzorová Baterie s.r.o., Pardubice."
+    },
+    "wasteBatteryTreatmentFacilities": {
+      "cs-CZ": "Zpracování odpadních baterií: Vzorová recyklace a.s., Ostrava."
+    },
+    "wasteBatterySafetyInstructions": {
+      "cs-CZ": "Poškozenou baterii skladujte v suchém, větraném a nehořlavém prostoru."
+    },
+    "batteryLabelSymbolMeaning": {
+      "cs-CZ": "Přeškrtnutá popelnice znamená povinnost odděleného sběru."
+    },
+    "batterySubstancesImpact": {
+      "cs-CZ": "Nesprávná likvidace může uvolnit elektrolyt a kovy do půdy a vody."
+    }
+  },
+  "expectedLifetimeCycles": 3000,
+  "cycleLifeReferenceTest": {
+    "cs-CZ": "Zkouška životnosti dle IEC 62660-1, 25 °C, 1C/1C, DoD 100 %."
+  },
+  "capacityExhaustionThreshold": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 70
+  },
+  "initialRoundTripEnergyEfficiency": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 95
+  },
+  "roundTripEfficiencyAtHalfCycleLife": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#percent",
+    "value": 92
+  },
+  "cycleLifeChargeCRate": {
+    "unit": "https://repository.product-passport.ec.europa.eu/core/vocabs/measurement-unit#reciprocalHour",
+    "value": 1
+  }
+}
